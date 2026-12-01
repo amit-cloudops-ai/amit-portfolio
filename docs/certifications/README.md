@@ -4,7 +4,7 @@
 
 | Credential | Issue date | Result | Evidence |
 |---|---:|---:|---|
-| AWS Solutions Architect_FSP | December 1, 2026 | Gold · 100/100 (M001: 40/40; M002: 60/60) | Original certificate PDF pending repository binary upload |
+| AWS Solutions Architect_FSP | December 1, 2026 | Gold · 100/100 (M001: 40/40; M002: 60/60) | [Original certificate PDF](aws-solutions-architect-futureskills-prime-nasscom.pdf) |
 
 **Issuer / framework:** FutureSkills Prime and NASSCOM IT-ITeS Sector Skills Council; competency standards developed in collaboration with industry and approved by the Government of India.  
 **Certificate ID:** `FSP/2026/12/10547977`
@@ -14,7 +14,7 @@
 
 **Learner:** Amit P Madakatti
 
-This directory preserves AWS-issued course completion certificates and training badges. Filenames use the credential or course title printed on each document.
+This directory preserves original credential evidence, including AWS Training & Certification course-completion certificates, AWS Partner training badges, and external skills-assessment certificates. Filenames use lowercase descriptive names based on the credential and issuer.
 
 ## AWS Partner technical training — October 21, 2026
 
@@ -78,7 +78,7 @@ The “AWS Technical Accredited, Trained Partner” item is represented by a bad
 
 ## Archive conventions
 
-- Preserve original AWS-issued PDF and badge content; only repository filenames and locations are normalised.
+- Preserve original PDF and badge content; only repository filenames and locations are normalised.
 - Use lowercase descriptive filenames separated by hyphens.
 - Add future credentials with the issuer's exact wording, completion date, evidence type and verification link.
 - Never commit account credentials, passwords, tokens or webhook URLs.
