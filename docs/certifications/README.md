@@ -1,5 +1,17 @@
 # Certifications, Training and Learning Archive
 
+## FutureSkills Prime / NASSCOM assessment — December 1, 2026
+
+| Credential | Issue date | Result | Evidence |
+|---|---:|---:|---|
+| AWS Solutions Architect_FSP | December 1, 2026 | Gold · 100/100 (M001: 40/40; M002: 60/60) | Original certificate PDF pending repository binary upload |
+
+**Issuer / framework:** FutureSkills Prime and NASSCOM IT-ITeS Sector Skills Council; competency standards developed in collaboration with industry and approved by the Government of India.  
+**Certificate ID:** `FSP/2026/12/10547977`
+
+**Credential classification:** This is a FutureSkills Prime / NASSCOM assessment certificate for `AWS Solutions Architect_FSP`. It is not an AWS-issued or proctored AWS Certification exam credential. Keep it classified separately from AWS Training & Certification course-completion certificates.
+
+
 **Learner:** Amit P Madakatti
 
 This directory preserves AWS-issued course completion certificates and training badges. Filenames use the credential or course title printed on each document.
